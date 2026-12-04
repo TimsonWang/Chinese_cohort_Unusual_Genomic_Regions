@@ -1,0 +1,15 @@
+{
+  "ihs_analysis.vcf_files": [
+    "/path/to/chr1.phased.vcf.gz",
+    "/path/to/chr2.phased.vcf.gz",
+    "..."
+  ],
+  "ihs_analysis.map_files": [
+    "/path/to/chr1.map",
+    "/path/to/chr2.map",
+    "..."
+  ],
+  "ihs_analysis.chr_numbers": ["1", "2", "..."],
+  "ihs_analysis.threads": 15,
+  "ihs_analysis.winsize": 200000
+}
