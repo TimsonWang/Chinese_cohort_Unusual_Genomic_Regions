@@ -1,0 +1,52 @@
+region_id,chrom,start,end,size_mb,structural_annotation,selection_annotation,has_structural,has_selection,attribution,cross_assembly_status,in_liu_catalog
+chr1:45340000-46140000,chr1,45340000,46140000,0.8,,,0,0,unattributed,strict,Novel
+chr1:48720000-52620000,chr1,48720000,52620000,3.89,,EAS selected genes,0,1,pure_selection,strict,Novel
+chr1:72640000-73680000,chr1,72640000,73680000,1.04,,,0,0,unattributed,strict,Novel
+chr1:174100000-175040000,chr1,174100000,175040000,0.94,,Near iHS,0,1,pure_selection,strict,Known
+chr1:188930000-189780000,chr1,188930000,189780000,0.85,,Near iHS,0,1,pure_selection,strict,Novel
+chr2:27640000-28130000,chr2,27640000,28130000,0.49,GRCh38 assembly problem,,1,0,pure_structural,not reproduced,Novel
+chr2:97730000-98010000,chr2,97730000,98010000,0.28,"Near centromere, GRCh38 assembly problem",,1,0,pure_structural,not reproduced,Novel
+chr2:185400000-187510000,chr2,185400000,187510000,2.12,,,0,0,unattributed,strict,Novel
+chr2:197290000-198090000,chr2,197290000,198090000,0.79,GRCh38 assembly problem,EAS selected genes,1,1,mixed,not reproduced,Novel
+chr3:46860000-52920000,chr3,46860000,52920000,6.06,,EAS selected genes,0,1,pure_selection,strict,Novel
+chr3:57170000-57970000,chr3,57170000,57970000,0.8,GRCh38 assembly problem,Archaic introgression,1,1,mixed,not reproduced,Novel
+chr3:94770000-96080000,chr3,94770000,96080000,1.3,Near centromere,,1,0,pure_structural,strict,Novel
+chr4:19110000-19820000,chr4,19110000,19820000,0.7,,Near archaic introgression,0,1,pure_selection,strict,Novel
+chr4:33640000-34340000,chr4,33640000,34340000,0.7,,,0,0,unattributed,strict,Novel
+chr4:126810000-127370000,chr4,126810000,127370000,0.56,,Near archaic introgression,0,1,pure_selection,shifted,Novel
+chr5:41990000-42480000,chr5,41990000,42480000,0.49,,Near archaic introgression,0,1,pure_selection,strict,Novel
+chr5:43260000-52110000,chr5,43260000,52110000,8.85,Centromere,Near archaic introgression,1,1,mixed,strict,Known
+chr5:130270000-132210000,chr5,130270000,132210000,1.94,,,0,0,unattributed,strict,Novel
+chr6:26430000-27890000,chr6,26430000,27890000,1.46,,"Near iHS, SDS",0,1,pure_selection,strict,Known
+chr6:44680000-45430000,chr6,44680000,45430000,0.76,,EAS selected genes,0,1,pure_selection,strict,Novel
+chr6:56460000-63530000,chr6,56460000,63530000,7.07,Centromere,EAS selected genes,1,1,mixed,strict,Known
+chr6:145480000-146120000,chr6,145480000,146120000,0.65,,,0,0,unattributed,shifted,Novel
+chr7:57330000-67310000,chr7,57330000,67310000,9.98,Centromere,"iHS, SDS, Near archaic introgression",1,1,mixed,strict,Known
+chr7:69470000-70460000,chr7,69470000,70460000,0.99,Near SV,Archaic introgression,1,1,mixed,shifted,Novel
+chr8:42610000-48360000,chr8,42610000,48360000,5.75,Centromere,,1,0,pure_structural,strict,Known
+chr8:49370000-50420000,chr8,49370000,50420000,1.05,,"iHS, EAS selected genes",0,1,pure_selection,strict,Novel
+chr8:98440000-99860000,chr8,98440000,99860000,1.42,,EAS selected genes,0,1,pure_selection,strict,Novel
+chr8:111610000-112580000,chr8,111610000,112580000,0.97,,"iHS, Near archaic introgression",0,1,pure_selection,strict,Novel
+chr9:42730000-43270000,chr9,42730000,43270000,0.54,"Near centromere, GIAB-difficult",Near archaic introgression,1,1,mixed,shifted,Known
+chr9:60520000-65570000,chr9,60520000,65570000,5.06,GIAB-difficult,,1,0,pure_structural,strict,Known
+chr10:37020000-42700000,chr10,37020000,42700000,5.68,Centromere,EAS selected genes,1,1,mixed,strict,Known
+chr10:72980000-73630000,chr10,72980000,73630000,0.65,,EAS selected genes,0,1,pure_selection,shifted,Novel
+chr11:31110000-31780000,chr11,31110000,31780000,0.67,GRCh38 assembly problem,Near archaic introgression,1,1,mixed,not reproduced,Novel
+chr11:46020000-57410000,chr11,46020000,57410000,11.39,"Centromere, SV","iHS, SDS, EAS selected genes",1,1,mixed,strict,Known
+chr11:61680000-61900000,chr11,61680000,61900000,0.22,,"iHS, EAS selected genes",0,1,pure_selection,strict,Known
+chr12:33060000-39440000,chr12,33060000,39440000,6.38,Centromere,EAS selected genes,1,1,mixed,strict,Known
+chr12:73460000-74290000,chr12,73460000,74290000,0.83,GRCh38 assembly problem,,1,0,pure_structural,not reproduced,Novel
+chr12:110890000-112680000,chr12,110890000,112680000,1.79,,"SDS, EAS selected genes",0,1,pure_selection,strict,Novel
+chr13:98790000-99110000,chr13,98790000,99110000,0.32,,Near archaic introgression,0,1,pure_selection,shifted,Novel
+chr14:65960000-67460000,chr14,65960000,67460000,1.5,GRCh38 assembly problem,"Near iHS, Near archaic introgression",1,1,mixed,not reproduced,Known
+chr14:105500000-105530000,chr14,105500000,105530000,0.03,,SDS,0,1,pure_selection,shifted,Known
+chr15:42620000-44680000,chr15,42620000,44680000,2.06,Near SV,"Near archaic introgression, EAS selected genes",1,1,mixed,strict,Novel
+chr15:71810000-72810000,chr15,71810000,72810000,1,,EAS selected genes,0,1,pure_selection,shifted,Novel
+chr15:76180000-76960000,chr15,76180000,76960000,0.78,GRCh38 assembly problem,,1,0,pure_structural,not reproduced,Novel
+chr16:33640000-36340000,chr16,33640000,36340000,2.69,"Centromere, SV, GRCh38 assembly problem","SDS, Near archaic introgression",1,1,mixed,not reproduced,Known
+chr17:22170000-27240000,chr17,22170000,27240000,5.07,"Centromere, Near SV",,1,0,pure_structural,strict,Novel
+chr17:29570000-30210000,chr17,29570000,30210000,0.64,Near SV,,1,0,pure_structural,strict,Novel
+chr18:15200000-21900000,chr18,15200000,21900000,6.71,"Centromere, GIAB-difficult",,1,0,pure_structural,strict,Novel
+chr19:23620000-27940000,chr19,23620000,27940000,4.32,"Centromere, GIAB-difficult",,1,0,pure_structural,strict,Novel
+chr20:25060000-31930000,chr20,25060000,31930000,6.87,"Centromere, GIAB-difficult",,1,0,pure_structural,strict,Known
+chr22:41020000-41890000,chr22,41020000,41890000,0.87,,,0,0,unattributed,strict,Novel
